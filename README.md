@@ -30,7 +30,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 1 份报告（含底稿）· 1 家公司 · 0 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-04。
+> 📊 全部 5 份报告（含底稿）· 5 家公司 · 0 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-04。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -677,12 +677,16 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 1 份报告 · 1 家公司 · 0 个专题 · 更新至 2026-12-04
+**📊 [全部研究索引 →](reports/README.md)** ｜ 5 份报告 · 5 家公司 · 0 个专题 · 更新至 2026-12-04
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
+| 2026-12-04 | [巴菲特价值投资买入前 Checklist：VGT（Vanguard Information Technology ETF）](reports/VGT/VGT-checklist-20261204.md) | VGT |
+| 2026-12-04 | [巴菲特价值投资买入前 Checklist：SMH（VanEck Semiconductor ETF）](reports/SMH/SMH-checklist-20261204.md) | SMH |
+| 2026-12-04 | [巴菲特价值投资买入前 Checklist：GOOGL（Alphabet Inc.）](reports/GOOGL/GOOGL-checklist-20261204.md) | GOOGL |
+| 2026-12-04 | [巴菲特价值投资买入前 Checklist：BRK.B（Berkshire Hathaway Inc.）](reports/BRK.B/BRK.B-checklist-20261204.md) | BRK.B |
 | 2026-12-04 | [巴菲特价值投资买入前 Checklist：VOO（Vanguard S&P 500 ETF）](reports/VOO/VOO-checklist-20261204.md) | VOO |
 
 <!-- REPORTS-INDEX:END -->

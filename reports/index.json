@@ -1,8 +1,52 @@
 {
-  "count": 1,
-  "published": 1,
+  "count": 5,
+  "published": 5,
   "drafts": 0,
   "reports": [
+    {
+      "title": "巴菲特价值投资买入前 Checklist：VGT（Vanguard Information Technology ETF）",
+      "path": "reports/VGT/VGT-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "VGT",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：SMH（VanEck Semiconductor ETF）",
+      "path": "reports/SMH/SMH-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "SMH",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：GOOGL（Alphabet Inc.）",
+      "path": "reports/GOOGL/GOOGL-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "GOOGL",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：BRK.B（Berkshire Hathaway Inc.）",
+      "path": "reports/BRK.B/BRK.B-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "BRK.B",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "巴菲特价值投资买入前 Checklist：VOO（Vanguard S&P 500 ETF）",
       "path": "reports/VOO/VOO-checklist-20261204.md",

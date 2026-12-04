@@ -1,6 +1,18 @@
 {
-  "count": 0,
-  "published": 0,
+  "count": 1,
+  "published": 1,
   "drafts": 0,
-  "reports": []
+  "reports": [
+    {
+      "title": "巴菲特价值投资买入前 Checklist：VOO（Vanguard S&P 500 ETF）",
+      "path": "reports/VOO/VOO-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "VOO",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    }
+  ]
 }
